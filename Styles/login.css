@@ -1,0 +1,150 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+body {
+        background-color: #f2f4f7;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+    gap: 50px;
+    height: auto;
+    align-items: center;
+    width: 100%;
+}
+
+.leftBox {
+    width: 600px;
+}
+
+.leftBox img {
+    width: 350px;
+}
+
+.leftBox p {
+    font-size: 32px;
+    font-family: Helvetica;
+    margin-bottom: 100px;
+}
+
+.rightBox {
+    background-color: white;
+    width: 450px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.inputEmail,
+.inputPassword {
+    margin-bottom: 10px;
+    height: 50px;
+}
+
+.inputEmail input,
+.inputPassword input {
+    border: solid 1px rgba(1, 1, 1, 0.196);
+    border-radius: 6px;
+    width: 100%;
+    height: 100%;
+    padding-left: 20px;
+    font-size: 18px;
+}
+
+.inputEmail input:focus,
+.inputPassword input:focus {
+    outline: none;
+    border: 1px solid #0866ff;
+
+}
+
+
+.loginBtn {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    height: 48px;
+}
+
+.loginBtn button {
+    height: 100%;
+    width: 100%;
+    background-color: #0867ff;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.loginBtn button:hover {
+
+    background-color: #0867ffd3
+}
+
+.rightBox a {
+    text-decoration: none;
+    text-align: center;
+    color: #0867ff;
+}
+
+.rightBox a:hover {
+text-decoration: underline;
+}
+
+
+hr {
+    margin: 25px 0;
+    border: 0.1px solid #DADDE1;
+}
+
+.registerBtn button {
+    height: 48px;
+    width: 199.6px;
+    background-color: #42b72a;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;  
+    margin-left: 100px; 
+
+}
+
+.registerBtn button:hover {
+
+    background-color: #279b0f;
+}
+
+.inputPassword {
+    position: relative;
+}
+
+.inputPassword i {
+    position: absolute;
+    top: 20px;
+    right: 15px;
+}
+
+.last-text {
+     margin-top: 30px;
+     margin-left: 650px;
+     text-align: center;
+
+}
+
+.last-text a {
+text-decoration: none;
+color: black;
+}
+
+.last-text a:hover {
+text-decoration: underline rgb(18, 18, 18);
+}
